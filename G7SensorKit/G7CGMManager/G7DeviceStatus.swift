@@ -7,7 +7,6 @@
 //
 
 import LoopKit
-import LoopKitUI
 
 public struct G7DeviceStatusHighlight: DeviceStatusHighlight, Equatable {
     public let localizedMessage: String
